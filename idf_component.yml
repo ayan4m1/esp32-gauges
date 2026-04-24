@@ -1,0 +1,6 @@
+dependencies:
+  espressif/button: ^4.1.5
+  codewitch-honey-crisis/htcw_uix: ^1.8.15
+  codewitch-honey-crisis/htcw_esp_panel: ^0.8.0
+  codewitch-honey-crisis/htcw_gfx: ^2.2.17
+  codewitch-honey-crisis/htcw_json: ^0.2.6
